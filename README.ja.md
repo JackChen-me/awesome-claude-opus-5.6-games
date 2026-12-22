@@ -6,6 +6,8 @@
 
 Anthropic の Claude Opus 5.6 で作られたゲームを集めたリストです。下にジャンル別に並べています。**プレイ** を押すと、作者がゲームを公開しているページが開きます。サムネイルを押すと agentplugins.pro で動画を見られ、作者がプロンプトを公開していればワンクリックでコピーできます（GitHub では動画を再生できません）。どのゲームにも作者名と元の投稿へのリンクを付けています。
 
+**Claude Opus 5.6 でゲームを作りましたか？[プロンプトと一緒に投稿してください](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)。すべて審査し、作者名を明記して掲載します。**
+
 ### [agentplugins.pro で全41本を見る →](https://agentplugins.pro/ja/ai-games/claude-opus-5-6/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 **Star を付けておくと、あとで見返せます。作者が新しいゲームを公開するたびに追加しています。**
@@ -135,6 +137,6 @@ npx skills add JackChen-me/awesome-claude-opus-5.6-games
 
 掲載作品の作者で削除を希望する場合は、[issue を作成](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new)するか [support@agentplugins.pro](mailto:support@agentplugins.pro) にメールしてください。削除します。
 
-新しいゲームを投稿するには、投稿へのリンクを添えて[issue を作成](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new)してください。投稿に Claude Opus 5.6 で作ったと書かれている必要があります。
+Claude Opus 5.6 でゲームを作った方は、[投稿ページ](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)から投稿してください。ほかの人の作品を推薦するには、投稿へのリンクを添えて[issue を作成](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new)してください。投稿に Claude Opus 5.6 で作ったと書かれている必要があります。
 
 まとめ：[AgentPlugins](https://agentplugins.pro/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)

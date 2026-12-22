@@ -6,6 +6,8 @@
 
 A curated list of games people made with Anthropic's Claude Opus 5.6, grouped by genre below. **Play** opens a game on the page where its creator published it. Click a thumbnail to watch the video on agentplugins.pro, where you can copy the creator's prompt in one click when they shared one (GitHub can't play video). Each game credits its creator and links to the original post.
 
+**Made a game with Claude Opus 5.6? [Submit it with your prompt](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games). We review every one and credit you.**
+
 ### [Watch all 41 on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 **Star this repo to come back for more: new games are added as creators post them.**
@@ -135,6 +137,6 @@ In each section, the games with the creator's prompt come first, then the most l
 
 If you made one of these and want it taken down, [open an issue](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new) or email [support@agentplugins.pro](mailto:support@agentplugins.pro), and it will be removed.
 
-To submit a game, [open an issue](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new) with a link to the post. The post needs to say it was made with Claude Opus 5.6.
+Made a game with Claude Opus 5.6? Submit it on [the submit page](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games). To suggest someone else's, [open an issue](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new) with a link to the post; the post needs to say it was made with Claude Opus 5.6.
 
 Collected by [AgentPlugins](https://agentplugins.pro/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games).
