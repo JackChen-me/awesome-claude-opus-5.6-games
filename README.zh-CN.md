@@ -6,6 +6,8 @@
 
 大家用 Anthropic 的 Claude Opus 5.6 做的游戏，下面按类型分组。点 **试玩** 会打开作者发布游戏的页面。点缩略图可以在 agentplugins.pro 看视频，作者公开了提示词的，一键就能复制（GitHub 不能播放视频）。每个游戏都注明了作者，并链接到原帖。
 
+**用 Claude Opus 5.6 做了游戏？[连同提示词投稿给我们](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)。每一件我们都会审，收录时署上你的名字。**
+
 ### [在 agentplugins.pro 看全部 41 个游戏 →](https://agentplugins.pro/zh/ai-games/claude-opus-5-6/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 **点个 Star，方便以后回来看：作者发布新游戏后，我们会陆续加进来。**
@@ -135,6 +137,6 @@ npx skills add JackChen-me/awesome-claude-opus-5.6-games
 
 如果你是其中某个作品的作者、希望下架，请[提交 issue](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new)或发邮件到 [support@agentplugins.pro](mailto:support@agentplugins.pro)，我们会删除。
 
-推荐新的游戏：请[提交 issue](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new)，附上帖子链接。帖子里需要写明是用 Claude Opus 5.6 做的。
+用 Claude Opus 5.6 做了游戏？请在[投稿页](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)投稿。推荐别人的作品：请[提交 issue](https://github.com/JackChen-me/awesome-claude-opus-5.6-games/issues/new)，附上帖子链接，帖子里需要写明是用 Claude Opus 5.6 做的。
 
 由 [AgentPlugins](https://agentplugins.pro/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games) 整理。
