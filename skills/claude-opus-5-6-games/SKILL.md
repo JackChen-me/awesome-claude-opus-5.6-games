@@ -5,7 +5,13 @@ description: "Find real games people made with Claude Opus 5.6 (41 so far): what
 
 # games made with Claude Opus 5.6
 
-[awesome-claude-opus-5.6-games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) collects games made with Claude Opus 5.6, 41 so far, 8 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added:
+[awesome-claude-opus-5.6-games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) collects games made with Claude Opus 5.6, 41 so far, 8 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
+
+```
+https://agentplugins.pro/skill-data/claude-opus-5-6-games/cases.jsonl
+```
+
+The same file on GitHub, if that one doesn't answer:
 
 ```
 https://raw.githubusercontent.com/JackChen-me/awesome-claude-opus-5.6-games/main/skills/claude-opus-5-6-games/cases.jsonl
@@ -17,7 +23,7 @@ The user wants to make a game with Claude Opus 5.6 (or Codex, Claude Code) and w
 
 ## Find entries
 
-1. Read `cases.jsonl` next to this file. If you can reach the network, fetch the URL above instead: it has the newest entries.
+1. Read `cases.jsonl` next to this file. If you can reach the network, fetch the first URL above instead: it has the newest entries. If it fails, use the GitHub one, then the local file.
 2. Filter by `type`: `action` (Action), `shooter` (Shooter), `racing` (Racing), `rpg` (RPG), `fighting` (Fighting), `platformer` (Platformer), `strategy` (Strategy), `simulation` (Simulation), `sports` (Sports), `puzzle` (Puzzle), `other` (Other).
 3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `webgl` (WebGL), `other` (Other).
 4. Search `title` and `summary` for the user's own words. Keep only entries with a `play` link when they want something to try now.
