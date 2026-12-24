@@ -2,6 +2,8 @@
 
 By [Loktar 🇺🇸](https://x.com/loktar00) · [View on X](https://x.com/loktar00/status/2135188099550601454) · [Play](https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/) · posted Dec 22, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/torchlight-depths/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/loktar00/status/2135188103421657434). It belongs to Loktar 🇺🇸.
@@ -15,7 +17,5 @@ Build the dungeon in code: rough stone-block walls with cut-away fronts so the i
 
 ATTRACT MODE QUALITY (REQUIRED, in addition to everything else said about attract mode): the self-playing demo must look like a skilled player is really playing. It starts on its own as soon as the page has loaded, and starts again by itself after about 15 seconds without input (and after a game-over, win or result card has been idle for 15 seconds). The AI must (1) move with the real gait and the real physics, exactly as the player would: it uses the same movement, aiming, shooting, building and interaction code paths and the same rules, never teleports and never cheats; (2) choose purposeful targets (the nearest ripe plant, the most dangerous enemy, the next chimney, the best tile, the stray sheep) and head for them along a real path that goes around obstacles, walls and props, never through them; (3) show EVERY core mechanic of the game within about 60 seconds (for example moving, aiming, firing or throwing, picking up, upgrading or building, using cover, taking damage, a kill, a wave or level change, a refill or pickup, a failure and a restart if the game has them); (4) make visible progress (score, wave, harvest, flock or build counts rise over time) and never stay stuck, idle, jittering, spinning on the spot, oscillating between two targets or repeating one action; add a watchdog that, when no progress has happened for 6 seconds, picks a new goal; (5) vary its behaviour with a seeded generator so successive minutes differ; (6) never block the first-input hand-over: any key, click or touch ends the demo cleanly, resets to a fresh game with the normal controls, and does not trigger an action itself. For this game the hand-over keeps the current run: the first input simply gives the player control of the hero where it stands, without an action of its own, and control returns to the AI after a few seconds without input, as described above.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/torchlight-depths/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 [All games in this collection](../README.md)

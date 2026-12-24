@@ -2,6 +2,8 @@
 
 By [Melih Karakelle](https://x.com/MelihKarakelle) · [View on X](https://x.com/MelihKarakelle/status/2135166935591494081) · [Play](https://games.melihkarakelle.com/silentkiller/) · posted Dec 22, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/silent-killer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/MelihKarakelle/status/2135183324725309479). It belongs to Melih Karakelle.
@@ -19,7 +21,5 @@ Copied word for word from [where the creator shared it](https://x.com/MelihKarak
 - Bu oyunda Codex kullanma, her şeyi kendin yap.
 - Önce oyunun asset'lerini belirle, sonra her birini ayrı bir ajana ver. Ajanlar paralel çalışsın, iş hızlı bitsin.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/silent-killer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 [All games in this collection](../README.md)
