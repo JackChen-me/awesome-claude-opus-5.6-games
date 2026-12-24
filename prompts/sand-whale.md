@@ -2,6 +2,8 @@
 
 By [Titi](https://x.com/Ltlisgood) · [View on X](https://x.com/Ltlisgood/status/2135185215928823810) · posted Dec 22, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/sand-whale/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/Ltlisgood/status/2135205083281592696). It belongs to Titi.
@@ -15,7 +17,5 @@ In the city, the whale becomes a car on an elevated highway.
 Every world needs one colossal landmark in the sky, like a giant sun, for scale.
 Make it fast and surreal, with cinematic cameras.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/sand-whale/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 [All games in this collection](../README.md)

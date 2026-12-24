@@ -2,6 +2,8 @@
 
 By [Rez](https://x.com/RezAIT00) · [View on X](https://x.com/RezAIT00/status/2135112945306857615) · [Play](https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html) · posted Dec 21, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/standing-rain/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/RezAIT00/agent-demos/blob/1fe48852ef67138eca5f4cd7125ed5938b06c309/prompts/standing-rain/prompt.md). It belongs to Rez.
@@ -29,7 +31,5 @@ Copied word for word from [where the creator shared it](https://github.com/RezAI
 
 **Delivery:** one self-contained playable HTML file (60 fps at 1080p on a strong GPU, with quality settings), plus a 1920x1080, 60 fps gameplay film with sound, rendered from the same file.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/standing-rain/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 [All games in this collection](../README.md)

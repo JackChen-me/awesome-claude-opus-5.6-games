@@ -2,6 +2,8 @@
 
 By [NinjaCodex](https://x.com/N1njaCodex) · [View on X](https://x.com/N1njaCodex/status/2135129312168735103) · [Play](https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2) · posted Dec 21, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/hanami-gp/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/N1njaCodex/status/2135129352618549638). It belongs to NinjaCodex.
@@ -40,7 +42,5 @@ Title, countdown, HUD, pause, options, results. Keyboard, gamepad and touch. 60 
 
 After every stage take a screenshot, judge it with your eyes and fix what you see. Don't say "done" until you've played a full race.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/hanami-gp/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 [All games in this collection](../README.md)

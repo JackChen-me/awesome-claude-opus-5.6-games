@@ -2,6 +2,8 @@
 
 By [JasonMich](https://x.com/JasonMichalas) · [View on X](https://x.com/JasonMichalas/status/2135128261785006178) · [Play](https://jasonmichalas.github.io/halflight/) · posted Dec 21, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/halflight/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/JasonMichalas/halflight/blob/1a542a3081e6e53a2cc117afa6e2f0719c335e11/PROMPT.md). It belongs to JasonMich.
@@ -92,7 +94,5 @@ Run combat at 120 fixed simulation steps per second. Interpolate or ease the cam
 
 Deliver an editable project, a browser build and an offline build. Capture a separate 3840 × 2160 master at 60 fps with stereo audio. Advance exactly two simulation steps per frame. Check all 3,600 frame timestamps and review the fastest exchanges under low-bitrate 400p and 720p compression. Keep the master intact.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/halflight/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
 
 [All games in this collection](../README.md)
