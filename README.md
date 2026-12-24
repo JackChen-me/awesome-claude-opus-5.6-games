@@ -18,6 +18,8 @@ A curated list of games people made with Anthropic's Claude Opus 5.6, grouped by
 npx skills add JackChen-me/awesome-claude-opus-5.6-games
 ```
 
+**Make your own:** [How to write a prompt for an AI game: what 36 real prompts have in common](https://agentplugins.pro/guides/write-an-ai-game-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
+
 ## Contents
 
 - [Recently added](#recently-added)
