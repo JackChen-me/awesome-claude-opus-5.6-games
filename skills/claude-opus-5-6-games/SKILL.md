@@ -1,11 +1,11 @@
 ---
 name: claude-opus-5-6-games
-description: "Find real games people made with Claude Opus 5.6 (52 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with Claude Opus 5.6, Codex or Claude Code, asks what kinds of games Claude Opus 5.6 can make, or wants to make a game like one they saw."
+description: "Find real games people made with Claude Opus 5.6 (58 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with Claude Opus 5.6, Codex or Claude Code, asks what kinds of games Claude Opus 5.6 can make, or wants to make a game like one they saw."
 ---
 
 # games made with Claude Opus 5.6
 
-[awesome-claude-opus-5.6-games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) collects games made with Claude Opus 5.6, 52 so far, 13 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
+[awesome-claude-opus-5.6-games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) collects games made with Claude Opus 5.6, 58 so far, 14 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
 
 ```
 https://agentplugins.pro/skill-data/claude-opus-5-6-games/cases.jsonl
@@ -25,7 +25,7 @@ The user wants to make a game with Claude Opus 5.6 (or Codex, Claude Code) and w
 
 1. Read `cases.jsonl` next to this file. If you can reach the network, fetch the first URL above instead: it has the newest entries. If it fails, use the GitHub one, then the local file.
 2. Filter by `type`: `action` (Action), `shooter` (Shooter), `racing` (Racing), `rpg` (RPG), `fighting` (Fighting), `platformer` (Platformer), `strategy` (Strategy), `simulation` (Simulation), `sports` (Sports), `puzzle` (Puzzle), `other` (Other).
-3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `webgl` (WebGL), `other` (Other).
+3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `unreal` (Unreal Engine), `godot` (Godot), `webgl` (WebGL), `javascript` (JavaScript), `other` (Other).
 4. Search `title` and `summary` for the user's own words. Keep only entries with a `play` link when they want something to try now.
 5. Keep `hasPrompt: true` first when the user wants a prompt to start from; otherwise keep the file's order.
 6. Show 3 to 6 that fit.
