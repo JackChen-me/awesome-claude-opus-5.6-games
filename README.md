@@ -6,6 +6,8 @@
 
 A curated list of games people made with Anthropic's Claude Opus 5.6, grouped by genre below. **Play** opens a game on the page where its creator published it. Click a thumbnail to watch the video on agentplugins.pro, where you can copy the creator's prompt in one click when they shared one (GitHub can't play video). Each game credits its creator and links to the original post.
 
+**Same prompt, two models.** Ten prompts people wrote for GPT-6.3 Astra, run again word for word with Claude Opus 5.6. Play both versions of each. [Compare the games](https://agentplugins.pro/compare/opus-5-6-vs-gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
+
 **Made a game with Claude Opus 5.6? [Submit it with your prompt](https://agentplugins.pro/ai-games/claude-opus-5-6/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games). We review every one and credit you.**
 
 ### [Watch all 58 on agentplugins.pro →](https://agentplugins.pro/ai-games/claude-opus-5-6/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-games)
