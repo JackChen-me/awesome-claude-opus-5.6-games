@@ -1,11 +1,11 @@
 ---
 name: claude-opus-5-6-games
-description: "Find real games people made with Claude Opus 5.6 (47 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with Claude Opus 5.6, Codex or Claude Code, asks what kinds of games Claude Opus 5.6 can make, or wants to make a game like one they saw."
+description: "Find real games people made with Claude Opus 5.6 (41 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with Claude Opus 5.6, Codex or Claude Code, asks what kinds of games Claude Opus 5.6 can make, or wants to make a game like one they saw."
 ---
 
 # games made with Claude Opus 5.6
 
-[awesome-claude-opus-5.6-games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) collects games made with Claude Opus 5.6, 47 so far, 11 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
+[awesome-claude-opus-5.6-games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) collects games made with Claude Opus 5.6, 41 so far, 11 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
 
 ```
 https://agentplugins.pro/skill-data/claude-opus-5-6-games/cases.jsonl
